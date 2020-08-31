@@ -43,3 +43,5 @@ Here are some images of the settings I used for this process:
 Once the data had been successfully saved into my S3 bucket, I used Amazon Athena to query down to the data I specifically needed for the solution.
 
 The code for my query can be viewed in-depth [here](https://github.com/mitchrad99/awsDataExchangeHack/blob/master/athena_query.sql).
+
+Essentially, this query shaves the dataset into only entries from people who have more than 20 entries in the US. This lowered the number of individual users in the dataset to around 15,000. Finally, for the sake of the hackathon, I filtered down to the data of 1,000 random individuals who had fit the criteria. This was my final dataset which is fed to the model.
