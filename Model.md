@@ -3,6 +3,7 @@
 
 
 ### Model Inputs:
+
 * 'UserDatabase.csv' from my S3 bucket, as has been collected through user interaction on the [WebApp](https://github.com/mitchrad99/awsDataExchangeHack/wiki/WebApp). 
   * A row in this table includes all answers to questions answered by the user on the web app. This includes covid positivity, symptoms, timing information, and known contact.
 
@@ -10,5 +11,10 @@
 
 * 'Location_Data.csv' from my S3 bucket. This is the resulting dataset of the [Athena query](https://github.com/mitchrad99/awsDataExchangeHack/wiki/Data) on the Data Exchange data.
 
+  * A row in this table represents an instance of device usage. Each row includes device_id, time, lat, long and geo_hash location.
 
 ### Model Output:
+
+* 'ids.csv' is written to my S3 bucket. This is accessed by the webapp to display the user's individual scores, locations of concern, etc.
+
+  * A row in this table represents all information for a single user. This includes contamination concern scores (total, symptoms and lifestyle/location-based), locations of concern, and timing information.
