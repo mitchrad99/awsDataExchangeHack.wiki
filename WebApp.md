@@ -14,9 +14,12 @@ For documentations' sake, we will walk through a typical use case, talking throu
 
 * The user is immediately welcomed with a message requesting for them to input their id and whether or not they have been diagnosed with Covid-19. Depending on their answer to the second question, another set of questions comes up.
     * If they have been diagnosed, they are asked for the dates and times of diagnosis and the first appearance of symptoms.
+
+<img src=https://github.com/mitchrad99/awsDataExchangeHack/blob/master/images/Screen%20Shot%202020-08-31%20at%206.02.38%20PM.png width="800" />
     * If they are not diagnosed, they are walked through a symptoms checklist and asked if they have had known contact with an individual who has been diagnosed. 
         * This checklist has been modeled off of the CDC guidelines and a similar daily health check that I have to complete at [The Ohio State University](https://safeandhealthy.osu.edu/daily-health-check) to go to class.
 
+<img src=https://github.com/mitchrad99/awsDataExchangeHack/blob/master/images/Screen%20Shot%202020-08-31%20at%206.02.47%20PM.png width="800" />
 * After answering all questions, they are able to either reset their answers or submit their information.
 
 * Once the information submission button is clicked, a number of processes are triggered through an API powered by AWS Lambda. This API was created through Amazon API Gateway and:
@@ -29,3 +32,4 @@ For documentations' sake, we will walk through a typical use case, talking throu
      2. A map showing locations where the user may have interacted with others who were infected.
      3. If the user has not been diagnosed but has a score above a threshold, instructions on how to find their nearest testing site.
 
+<img src=https://github.com/mitchrad99/awsDataExchangeHack/blob/master/images/Screen%20Shot%202020-08-31%20at%206.03.08%20PM.png width="800" />
