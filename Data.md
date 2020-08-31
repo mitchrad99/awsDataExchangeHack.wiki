@@ -24,7 +24,7 @@ Data Dictionary/Contents:
 * ip_address VARCHAR(40)
 * country_code CHAR(2)
 * country_name VARCHAR(256)
-* geo_hash VARCHAR(12)
+* geo_hash VARCHAR(12) (Precision within 10 meters)
 * consent VARCHAR(12)
 
 For the sake of the project, I used a single day's worth of data. I imported this single data set into S3 using AWS Glue.
