@@ -4,6 +4,9 @@ This is data from Kochava Collective (https://www.kochava.com/) and was provided
 
 Throughout the project, I was in contact with Garrett MacDonald at Kochava, who was very helpful with information related to the data.
 
+***
+
+
 This data set contains precision latitude/longitude coordinates for mobile devices with global geographic coverage. Each revision to the data set contains one day's worth of processed precision geo data. Data is provided via the Kochava Collective's SDK based GPS mobile device location footprint.
 
 
