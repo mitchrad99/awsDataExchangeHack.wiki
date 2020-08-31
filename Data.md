@@ -15,17 +15,17 @@ Data is from individuals all over the world, tracking location by longitude, lat
 
 Data Dictionary/Contents:
 
-sha1_device_id_value VARCHAR(40),
-device_id_type VARCHAR(4),
-activity_datetime TIMESTAMP,
-latitude NUMERIC(9,6),
-longitude NUMERIC(9,6),
-horizontal_accuracy DOUBLE PRECISION,
-ip_address VARCHAR(40),
-country_code CHAR(2),
-country_name VARCHAR(256),
-geo_hash VARCHAR(12),
-consent VARCHAR(12)
+* sha1_device_id_value VARCHAR(40)
+* device_id_type VARCHAR(4)
+* activity_datetime TIMESTAMP
+* latitude NUMERIC(9,6)
+* longitude NUMERIC(9,6)
+* horizontal_accuracy DOUBLE PRECISION
+* ip_address VARCHAR(40)
+* country_code CHAR(2)
+* country_name VARCHAR(256)
+* geo_hash VARCHAR(12)
+* consent VARCHAR(12)
 
 For the sake of the project, I used a single day's worth of data. I imported this single data set into S3 using AWS Glue.
 
