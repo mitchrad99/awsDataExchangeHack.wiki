@@ -37,7 +37,6 @@ Here are some images of the settings I used for this process:
 <img src=https://github.com/mitchrad99/awsDataExchangeHack/blob/master/images/Screen%20Shot%202020-08-31%20at%202.45.43%20PM.png width="600" />
 <img src=https://github.com/mitchrad99/awsDataExchangeHack/blob/master/images/Screen%20Shot%202020-08-31%20at%202.45.53%20PM.png width="800" />
 
-
 ***
 
 Once the data had been successfully saved into my S3 bucket, I used Amazon Athena to query down to the data I specifically needed for the solution.
