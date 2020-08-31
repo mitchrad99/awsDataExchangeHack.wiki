@@ -1,4 +1,5 @@
-Data was from AWS Data Exchange. https://console.aws.amazon.com/dataexchange/home?region=us-east-1#/subscriptions/prod-qcgfvl5bxmrnm
+Data was from AWS Data Exchange. [(Linked Here)](https://console.aws.amazon.com/dataexchange/home?region=us-east-1#/subscriptions/prod-qcgfvl5bxmrnm)
+
 This is data from Kochava Collective (https://www.kochava.com/) and was provided free to individuals working on projects relating to Covid-19.
 
 Throughout the project, I was in contact with Garrett MacDonald at Kochava, who was very helpful with information related to the data.
