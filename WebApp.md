@@ -8,7 +8,7 @@ The WebApp / Front End of this project serves multiple purposes:
 
 For documentations' sake, we will walk through a typical use case, talking through the utilized technology as we go.
 
-* The user will access the WebApp through the [internet](https://dev.d3eivtmyh1r51x.amplifyapp.com/). This is hosted using AWS Amplify. I uploaded my [file](https://github.com/mitchrad99/awsDataExchangeHack/blob/master/webapp_index.html) which includes code in html, css and javascript.
+* The user will access the WebApp through the [internet](https://dev.d39m95coo0jhve.amplifyapp.com/). This is hosted using AWS Amplify. I uploaded my [file](https://github.com/mitchrad99/awsDataExchangeHack/blob/master/webapp_index.html) which includes code in html, css and javascript.
 
 * The user is immediately welcomed with a message requesting for them to input their id and whether or not they have been diagnosed with Covid-19. Depending on their answer to the second question, another set of questions comes up.
     * If they have been diagnosed, they are asked for the dates and times of diagnosis and the first appearance of symptoms.
