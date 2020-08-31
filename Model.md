@@ -18,3 +18,6 @@
 * 'ids.csv' is written to my S3 bucket. This is accessed by the webapp to display the user's individual scores, locations of concern, etc.
 
   * A row in this table represents all information for a single user. This includes contamination concern scores (total, symptoms and lifestyle/location-based), locations of concern, and timing information.
+
+### Model Process:
+
