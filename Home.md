@@ -12,7 +12,6 @@
 * AWS Data Exchange
 * AWS Glue
 * Amazon Athena
-
 * AWS Amplify
 * Amazon API Gateway
 * AWS Lambda
@@ -20,9 +19,18 @@
 * AWS Sagemaker
 * AWS Data Pipeline
 
+## Other Services Used:
 * Leaflet.js
 * Mapbox
 
+## Background Information Used:
 * Cleveland Clinic Covid Risk Calculator
 * OSU Daily Health Check
 * OSU Location Tracking on campus- which modem
+
+## Languages:
+* Python
+* SQL
+* HTML
+* CSS
+* Javascript
