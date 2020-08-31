@@ -45,3 +45,9 @@ Once the data had been successfully saved into my S3 bucket, I used Amazon Athen
 The code for my query can be viewed in-depth [here](https://github.com/mitchrad99/awsDataExchangeHack/blob/master/athena_query.sql).
 
 Essentially, this query shaves the dataset into only entries from people who have more than 20 entries in the US. This lowered the number of individual users in the dataset to around 15,000. Finally, for the sake of the hackathon, I filtered down to the data of 1,000 random individuals who had fit the criteria. This was my final dataset which is fed to the model.
+
+The dataset is saved to my S3 bucket, where it can be accessed by the model in future steps.
+
+***
+
+In the future, the next step would be to automate the updating of data from the data source. I am only using a single day's data for my demonstration, but for a robust tool, this updating would need to be occurring frequently. As I will share in my video, the main goal of this project is to demonstrate an opportunity that could be utilized by institutions that have access to location data. In a final version of this project, the data from Kochava would be replaced with a different collection from a different source.
