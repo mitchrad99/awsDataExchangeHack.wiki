@@ -21,3 +21,4 @@
 
 ### Model Process:
 
+After loading the data from S3 using the boto3 library, I filter the location data a bit more for the sake of this exercise. I have decided to include users who have activity within the NYC metro area ({40.5, 41}, {-75, -73.5}
