@@ -28,7 +28,9 @@
 3. We also create a table for locations. This table has a row for every unique geohash that appears in the locations data. The more precise the geohashes, the more rows will be in this table. Additionally, the more precise, the less likely it is that two users will appear at the same location.
 
 4. Now, we enter into the calculation portion of the model:
-  * For each row of user input:
+  
+* For each row of user input:
+
     * If the user is infected, update their id and all locations they have visited while infected. This will raise the potential for contamination score of these locations.
     * If the user is not infected:
        * Calculate symptom score from symptoms entered on the WebApp. These symptoms are based off the CDC guidelines with additional inspiration from the [Cleveland Clinic Covid-19 Risk Calculator](https://consultqd.clevelandclinic.org/first-of-kind-covid-19-risk-calculator-helps-predict-likelihood-of-testing-positive-and-potential-disease-outcomes/)
@@ -39,5 +41,5 @@
        * Calculate the lifestyle score from interaction times with other individuals who are infected. Then, calculate the total score: a combination of lifestyle and symptoms.
        * Finally, if the total score is above a threshold, this user is flagged as deeply suspected and their locations are consequently flagged for future users.
 
-5. ids.csv is saved to my S3 bucket to be accessed by the WebApp.
+5. 'ids.csv' is saved to my S3 bucket to be accessed by the WebApp.
 
