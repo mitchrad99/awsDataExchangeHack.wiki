@@ -22,8 +22,8 @@ consent VARCHAR(12)
 
 For the sake of the project, I used a single day's worth of data. I imported this single data set into S3 using AWS Glue.
 
-![](https://github.com/mitchrad99/awsDataExchangeHack/blob/master/Screen%20Shot%202020-08-31%20at%202.45.25%20PM.png)
-![](https://github.com/mitchrad99/awsDataExchangeHack/blob/master/Screen%20Shot%202020-08-31%20at%202.45.33%20PM.png)
-![](https://github.com/mitchrad99/awsDataExchangeHack/blob/master/Screen%20Shot%202020-08-31%20at%202.45.38%20PM.png)
-![](https://github.com/mitchrad99/awsDataExchangeHack/blob/master/Screen%20Shot%202020-08-31%20at%202.45.43%20PM.png)
-![](https://github.com/mitchrad99/awsDataExchangeHack/blob/master/Screen%20Shot%202020-08-31%20at%202.45.53%20PM.png)
+![](https://github.com/mitchrad99/awsDataExchangeHack/blob/master/Screen%20Shot%202020-08-31%20at%202.45.25%20PM.png | width=100)
+![](https://github.com/mitchrad99/awsDataExchangeHack/blob/master/Screen%20Shot%202020-08-31%20at%202.45.33%20PM.png| width=100)
+![](https://github.com/mitchrad99/awsDataExchangeHack/blob/master/Screen%20Shot%202020-08-31%20at%202.45.38%20PM.png| width=100)
+![](https://github.com/mitchrad99/awsDataExchangeHack/blob/master/Screen%20Shot%202020-08-31%20at%202.45.43%20PM.png| width=100)
+![](https://github.com/mitchrad99/awsDataExchangeHack/blob/master/Screen%20Shot%202020-08-31%20at%202.45.53%20PM.png| width=100)
