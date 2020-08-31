@@ -9,6 +9,9 @@ Throughout the project, I was in contact with Garrett MacDonald at Kochava, who 
 
 This data set contains precision latitude/longitude coordinates for mobile devices with global geographic coverage. Each revision to the data set contains one day's worth of processed precision geo data. Data is provided via the Kochava Collective's SDK based GPS mobile device location footprint.
 
+Data is from individuals all over the world, tracking location by longitude, latitude and geo_hash.
+
+***
 
 Data Dictionary/Contents:
 
